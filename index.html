@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025: A Year of Accomplishments</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css">
+    <!-- PDF export styles -->
+    <script>
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.type = 'text/css';
+        link.href = window.location.search.match(/print-pdf/gi)
+            ? 'https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/css/print/pdf.css'
+            : 'https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/css/print/paper.css';
+        document.getElementsByTagName('head')[0].appendChild(link);
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+        :root {
+            --r-background-color: #0a0a0a;
+            --r-main-font: 'Inter', sans-serif;
+            --r-heading-font: 'Playfair Display', serif;
+            --r-main-color: #f0f0f0;
+            --r-heading-color: #ffffff;
+            --accent-gold: #d4a574;
+            --accent-warm: #e8c4a0;
+        }
+
+        .reveal {
+            font-family: var(--r-main-font);
+            font-size: 28px;
+        }
+
+        .reveal .slides {
+            text-align: center;
+        }
+
+        .reveal .slides section {
+            padding: 20px 40px;
+            box-sizing: border-box;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: center !important;
+            align-items: center !important;
+            height: 100% !important;
+        }
+
+        .reveal .slides section > * {
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .reveal h1, .reveal h2, .reveal h3 {
+            font-family: var(--r-heading-font);
+            font-weight: 700;
+            text-transform: none;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .reveal h1 {
+            font-size: 2.2em;
+            background: linear-gradient(135deg, #d4a574, #e8c4a0, #f5deb3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .reveal h2 {
+            color: var(--accent-gold);
+            font-size: 1.6em;
+        }
+
+        .reveal .title-slide h1 {
+            font-size: 2.5em;
+            margin-bottom: 0.3em;
+        }
+
+        .reveal .title-slide .subtitle {
+            font-size: 1.1em;
+            color: var(--accent-warm);
+            font-weight: 300;
+            letter-spacing: 0.1em;
+        }
+
+        .reveal .title-slide .year {
+            font-size: 6em;
+            font-weight: 700;
+            background: linear-gradient(180deg, #d4a574 0%, #8b6914 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 0.1em;
+        }
+
+        .reveal .person-intro {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .reveal .person-intro h1 {
+            font-size: 3.5em;
+            margin-bottom: 0;
+        }
+
+        .reveal .person-intro .emoji {
+            font-size: 3em;
+            margin-bottom: 0.3em;
+        }
+
+        .reveal ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            max-width: 700px;
+            margin: 0 auto;
+            display: inline-block;
+        }
+
+        .reveal li {
+            margin: 0.5em 0;
+            padding-left: 1.3em;
+            position: relative;
+            font-size: 0.75em;
+            line-height: 1.4;
+        }
+
+        .reveal li::before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: var(--accent-gold);
+        }
+
+        .reveal .highlight {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        .reveal .award-slide {
+            text-align: center;
+        }
+
+        .reveal .award-slide .trophy {
+            font-size: 3.5em;
+            margin-bottom: 0.2em;
+        }
+
+        .reveal .award-slide h2 {
+            font-size: 1.4em;
+            margin-bottom: 0.5em;
+        }
+
+        .reveal .award-slide .award-text {
+            font-size: 0.9em;
+            color: var(--accent-warm);
+            font-style: italic;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+
+        .reveal .section-divider {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+
+        .reveal .dad-section { background: linear-gradient(135deg, #1a1a2e 0%, #0f1419 100%); }
+        .reveal .mom-section { background: linear-gradient(135deg, #1e1a2e 0%, #140f19 100%); }
+        .reveal .tyler-section { background: linear-gradient(135deg, #1a2e1e 0%, #0f1914 100%); }
+
+        .reveal .final-slide h1 {
+            font-size: 2em;
+        }
+
+        .reveal .final-slide .hearts {
+            font-size: 2.5em;
+            margin-top: 0.5em;
+        }
+
+        .reveal .accomplishment-header {
+            font-size: 0.6em;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--accent-gold);
+            margin-bottom: 0.8em;
+        }
+
+        .small-note {
+            font-size: 0.55em;
+            color: #888;
+            margin-top: 0.8em;
+        }
+
+        .stat-highlight {
+            font-size: 2em;
+            color: var(--accent-gold);
+            font-weight: 700;
+            display: block;
+            margin: 0.3em 0;
+        }
+
+        .slide-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .slide-text {
+            font-size: 1em;
+            color: #ccc;
+            max-width: 550px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .slide-text-large {
+            font-size: 1.1em;
+            color: #ccc;
+        }
+
+        .medal {
+            font-size: 3em;
+            margin: 0.2em 0;
+        }
+
+        .medal-caption {
+            color: #ccc;
+            font-style: italic;
+            font-size: 0.85em;
+        }
+
+        /* PDF Print Styles */
+        @media print {
+            .reveal .slides section {
+                page-break-after: always;
+            }
+            .reveal {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Title Slide -->
+            <section class="title-slide">
+                <div class="year">2025</div>
+                <h1>A Year of Accomplishments</h1>
+                <p class="subtitle">Celebrating Our Family</p>
+            </section>
+
+            <!-- Intro -->
+            <section>
+                <h2>What a year it's been.</h2>
+                <p class="slide-text">
+                    Let's take a moment to celebrate<br>
+                    everything we've achieved together—<br>
+                    and everything that makes each of us<br>
+                    exactly who we are.
+                </p>
+            </section>
+
+            <!-- ==================== DAD ==================== -->
+
+            <section class="person-intro dad-section">
+                <div class="emoji">👨‍💼</div>
+                <h1>Dad</h1>
+            </section>
+
+            <section class="dad-section">
+                <p class="accomplishment-header">Major Milestones</p>
+                <h2>Published a Book</h2>
+                <p class="slide-text-large">
+                    An author in the family. Wow.
+                </p>
+                <p class="small-note">(And still working on those memoirs...)</p>
+            </section>
+
+            <section class="dad-section">
+                <p class="accomplishment-header">Business Leadership</p>
+                <ul>
+                    <li>Migrated <span class="highlight">CADtools to subscriptions</span></li>
+                    <li>Managing Hotdoor in new & efficient ways</li>
+                    <li>Fired someone for the first time — <span class="highlight">assertive!</span></li>
+                    <li>Growing as a leader every day</li>
+                </ul>
+            </section>
+
+            <section class="dad-section">
+                <p class="accomplishment-header">Community & Creativity</p>
+                <ul>
+                    <li>Funded the <span class="highlight">Reddog Kickstarter</span></li>
+                    <li>Bought and moved into a <span class="highlight">new third space</span></li>
+                    <li>Running a large community of creators</li>
+                    <li><span class="highlight">Executive Director</span> of Community Jams</li>
+                </ul>
+            </section>
+
+            <section class="dad-section">
+                <p class="accomplishment-header">Personal Growth</p>
+                <ul>
+                    <li><span class="highlight">Healthy weight</span> maintained all year</li>
+                    <li>Stayed connected with lifelong friends</li>
+                    <li>Reconnecting with his mom <span class="highlight">(wow!)</span></li>
+                    <li>Supporting everyone around him, always</li>
+                </ul>
+            </section>
+
+            <section class="award-slide dad-section">
+                <div class="trophy">🏆</div>
+                <h2>The Consistency & Nurturing Award</h2>
+                <p class="award-text">
+                    For uplifting those around him as well as himself.<br>
+                    The ultimate support role. A supportive partner.<br>
+                    The one who keeps everyone going.
+                </p>
+            </section>
+
+            <!-- ==================== MOM ==================== -->
+
+            <section class="person-intro mom-section">
+                <div class="emoji">👩‍🎨</div>
+                <h1>Mom</h1>
+            </section>
+
+            <section class="mom-section">
+                <p class="accomplishment-header">The Big Project</p>
+                <h2>Jamble</h2>
+                <p class="slide-text">
+                    She started exactly one year ago.<br>
+                    Look how far it's come.
+                </p>
+                <span class="stat-highlight">1 Year of Building</span>
+            </section>
+
+            <section class="mom-section">
+                <p class="accomplishment-header">Jamble Features Built</p>
+                <ul>
+                    <li><span class="highlight">Rhythm backing tracks</span></li>
+                    <li>Import/export from previous applications</li>
+                    <li>Attendance & donation tracking</li>
+                    <li>Customizable display options</li>
+                    <li>Real-time testing at jams</li>
+                </ul>
+            </section>
+
+            <section class="mom-section">
+                <h2>Most Claude Credits Used</h2>
+                <p class="medal">🥇</p>
+                <p class="medal-caption">A true power user.</p>
+            </section>
+
+            <section class="mom-section">
+                <p class="accomplishment-header">Community & Personal Growth</p>
+                <ul>
+                    <li>New era of <span class="highlight">Community Jams</span> with Clubhouse</li>
+                    <li>Designed the <span class="highlight">upstairs Clubhouse</span></li>
+                    <li>Hosting and attending jams regularly</li>
+                    <li>Being more <span class="highlight">true to herself</span></li>
+                </ul>
+            </section>
+
+            <section class="award-slide mom-section">
+                <div class="trophy">🏆</div>
+                <h2>The Builder Award</h2>
+                <p class="award-text">
+                    For creating something from nothing.<br>
+                    For learning, iterating, and never giving up.<br>
+                    For bringing music and community together.
+                </p>
+            </section>
+
+            <!-- ==================== TYLER ==================== -->
+
+            <section class="person-intro tyler-section">
+                <div class="emoji">🚀</div>
+                <h1>Tyler</h1>
+            </section>
+
+            <section class="tyler-section">
+                <p class="accomplishment-header">The Big Launch</p>
+                <h2>Float</h2>
+                <p class="slide-text-large">
+                    The big product of the year.
+                </p>
+                <p style="color: var(--accent-gold); font-size: 0.9em; margin-top: 0.8em;">
+                    Started a new project AND built a whole team.
+                </p>
+            </section>
+
+            <section class="tyler-section">
+                <p class="accomplishment-header">Leadership & Growth</p>
+                <ul>
+                    <li>Evolving as a <span class="highlight">leader and creator</span></li>
+                    <li>Consistent in his career goals</li>
+                    <li>Keeping up with the changing world</li>
+                    <li>Shares his findings earnestly</li>
+                    <li>Helps family understand <span class="highlight">new metas</span></li>
+                </ul>
+            </section>
+
+            <section class="tyler-section">
+                <p class="accomplishment-header">Personal Life</p>
+                <ul>
+                    <li>Managing his <span class="highlight">new relationship</span> well</li>
+                    <li>Eating better, looking healthy</li>
+                    <li>Given lots of time to his parents —<br><span class="highlight">which they value immensely</span></li>
+                </ul>
+            </section>
+
+            <section class="award-slide tyler-section">
+                <div class="trophy">🏆</div>
+                <h2>The Adaptability Award</h2>
+                <p class="award-text">
+                    For keeping up with the ever-changing world.<br>
+                    For building something new while staying grounded.<br>
+                    For always being there for family.
+                </p>
+            </section>
+
+            <!-- ==================== FINALE ==================== -->
+
+            <section>
+                <h2>2025 in Review</h2>
+                <p class="slide-text">
+                    A book published.<br>
+                    A music tool built.<br>
+                    A product launched.<br>
+                    <span class="highlight">A family that supports each other.</span>
+                </p>
+            </section>
+
+            <section class="final-slide">
+                <h1>Here's to 2026</h1>
+                <p style="font-size: 1.1em; color: var(--accent-warm);">
+                    and everything we'll accomplish together.
+                </p>
+                <div class="hearts">❤️</div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            transition: 'fade',
+            transitionSpeed: 'slow',
+            backgroundTransition: 'fade',
+            center: true,
+            controls: true,
+            progress: true,
+            slideNumber: false,
+            keyboard: true,
+            touch: true,
+            autoSlide: 0,
+            width: 960,
+            height: 700,
+            margin: 0.1,
+        });
+    </script>
+</body>
+</html>
